@@ -18,4 +18,8 @@ a0 = {(0,0) = 1, (0, 1) = 4,  (0,2) = 3, (1, 0) = 7,
 ![a0](https://github.com/Endo99/Project_Smart_Agent/blob/main/Images/a0_small.png)
 
 
+**Estado Objetivo**
+
+
+
 
