@@ -2,13 +2,13 @@
 
   def_acoes(estado: Ambiente) -> Sequence[Acao]:
  	ações(a0)-> Mover(0, Baixo)
-	ações(a1)->Mover(0, Direita)
-	ações(a2)->Mover(0, Baixo)
-	ações(a3)->Mover(0, Baixo)
-        ações(a4)->Mover(0, Esquerda)
-	ações(a5)->Mover(0, Cima)
-	ações(a6)->Mover(0, Direita)
-	ações(a7)->Mover(0, Cima)
+	ações(a1)-> Mover(0, Direita)
+	ações(a2)-> Mover(0, Baixo)
+	ações(a3)-> Mover(0, Baixo)
+        ações(a4)-> Mover(0, Esquerda)
+	ações(a5)-> Mover(0, Cima)
+	ações(a6)-> Mover(0, Direita)
+	ações(a7)-> Mover(0, Cima)
 
 ## Plano (Sequência de ações) -> P
 
@@ -31,5 +31,4 @@
 
 ## Custo
 
-  Custo
   Toda ação tem custo uniforme, logo custo(s, a, s') -> 1
