@@ -9,6 +9,7 @@
 	ações(a5)->Mover(0, Cima)
 	ações(a6)->Mover(0, Direita)
 	ações(a7)->Mover(0, Cima)
+
 ## Plano (Sequência de ações) -> P
 
   1. Mover(0, Cima) -> Transforma o ambiente a0 em a1
