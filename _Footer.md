@@ -32,3 +32,11 @@
 ## Custo
 
   Toda ação tem custo uniforme, logo custo(s, a, s') -> 1
+
+## Grafo partindo do início
+
+![Grafos_8_puzzle](https://photos.app.goo.gl/Aos6o89qYYCxa68E7)
+
+## Grafo reverso
+
+![Grafo_Reverso](https://photos.app.goo.gl/h622xvtS9jj1dJSG9)
