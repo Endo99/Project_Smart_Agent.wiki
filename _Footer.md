@@ -2,7 +2,7 @@
 
   `def mover(tabuleiro, peça[x][y], vazio[x][y]):
 
-      peça[x][y], vazio[x][y] = vazio[x][y], peça[x][y]'
+      peça[x][y], vazio[x][y] = vazio[x][y], peça[x][y]´
 
 Ao clicar em uma peça, a peça vazio troca de posição com aquela.
 
