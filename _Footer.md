@@ -28,8 +28,8 @@ Não é permitido mover peças na diagonal, ou peças que não forem vizinhas.
 
 ## Espaço de Estados
 
-![Grafos_8_puzzle](https://photos.app.goo.gl/Aos6o89qYYCxa68E7)
+![](https://github.com/Endo99/Project_Smart_Agent/blob/main/src/Images/space_states.png)
 
 ## Grafo reverso
 
-![Grafo_Reverso](https://photos.app.goo.gl/h622xvtS9jj1dJSG9)
+![](https://github.com/Endo99/Project_Smart_Agent/blob/main/src/Images/Reverse.jpg)
